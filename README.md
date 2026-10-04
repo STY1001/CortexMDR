@@ -11,6 +11,15 @@ A script to remove Cortex XDR without password or uninstall token
 
 ## Usage
 
+### Method 1
+1. Download the .zip source code
+2. Extract-it
+3. Boot the target PC in SafeMode or on a WinPE (with PowerShell)
+4. Launch `CortexMDR.bat` as Administrator
+5. Follow the instructions.
+6. Enjoy !
+
+### Method 2
 1. Download the `CortexMDR.ps1` script
 2. Boot the target PC in SafeMode or on a WinPE (with PowerShell)
 3. Open PowerShell as Administrator.
