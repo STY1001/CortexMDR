@@ -7,7 +7,7 @@ A script to remove Cortex XDR without password or uninstall token
 
 - Admin rights
 - PowerShell
-- Neutralised Cortex XDR (with SafeMode of WinPE)
+- Neutralised Cortex XDR (with SafeMode or WinPE)
 
 ## Usage
 
